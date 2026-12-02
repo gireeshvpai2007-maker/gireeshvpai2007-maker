@@ -14,9 +14,9 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=20261130192003"/>
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=20261130192003"/>
-  <img alt="GitHub profile overview" src="dark_mode.svg?v=20261130192003"/>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=20261202024237"/>
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=20261202024237"/>
+  <img alt="GitHub profile overview" src="dark_mode.svg?v=20261202024237"/>
 </picture>
 
 ---
